@@ -35,11 +35,11 @@ console.log(number)
 
 //task 5 
 
-// let word = 'Hello'
-// console.log(word)
+let word = 'Hello'
+console.log(word)
 
-// let word = 'hello world'
-// console.log(word)
+let word = 'hello world'
+console.log(word)
 
 //task 6
 
